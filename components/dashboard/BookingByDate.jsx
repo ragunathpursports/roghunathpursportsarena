@@ -11,7 +11,7 @@ export default function BookingByDate() {
   };
 
   const [selectedDate, setSelectedDate] = useState(getTodayDate());
-  const [selectedArena, setSelectedArena] = useState("Bhairab Sports Arena");
+  const [selectedArena, setSelectedArena] = useState("Roghunathpur Sports Arena");
   const [loading, setLoading] = useState(true);
   const [errorMsg, setErrorMsg] = useState("");
 
@@ -226,7 +226,7 @@ export default function BookingByDate() {
             className="secondary-button"
             onClick={() => {
               setSelectedDate(getTodayDate());
-              setSelectedArena("Bhairab Sports Arena");
+              setSelectedArena("Roghunathpur Sports Arena");
             }}
             style={{ marginRight: '10px', backgroundColor: '#6c757d', color: '#fff', border: 'none', padding: '8px 15px', borderRadius: '4px', cursor: 'pointer' }}
           >

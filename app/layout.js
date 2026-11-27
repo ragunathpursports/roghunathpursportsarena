@@ -8,8 +8,8 @@ import PaymentStatusHandler from '@/components/PaymentStatusHandler';
 import { Suspense } from 'react';
 
 export const metadata = {
-  title: "Bhairab Sports Arena",
-  description: "The Home of Football in Bhairab",
+  title: "Roghunathpur Sports Arena",
+  description: "The Home of Football in Kashinathpur, Homna",
 };
 
 export default function RootLayout({ children }) {

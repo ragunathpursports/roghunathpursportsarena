@@ -8,11 +8,11 @@ import { TIME_SLOTS } from "@/lib/pricing";
 const ManageSlotPrice = () => {
     const [pricingData, setPricingData] = useState([]);
     const [loading, setLoading] = useState(true);
-    const [selectedArena, setSelectedArena] = useState("Bhairab Sports Arena");
+    const [selectedArena, setSelectedArena] = useState("Roghunathpur Sports Arena");
     const [activeDayTab, setActiveDayTab] = useState("regular"); // "regular" | "friday" | "saturday"
 
     const [arenaPricing, setArenaPricing] = useState({
-        arenaName: "Bhairab Sports Arena",
+        arenaName: "Roghunathpur Sports Arena",
         defaultPrice: 2500,
         timeSlots: [],
         fridayDefaultPrice: null,

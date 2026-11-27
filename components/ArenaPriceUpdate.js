@@ -4,7 +4,7 @@ import { useState } from 'react';
 const ArenaPriceUpdate = () => {
 
     const [formData, setFormData] = useState({
-        "Bhairab Sports Arena": 2500,
+        "Roghunathpur Sports Arena": 2500,
     });
 
     const [showConfirm, setShowConfirm] = useState(false);
@@ -29,9 +29,9 @@ const ArenaPriceUpdate = () => {
         <>
             <section>
                 <input
-                    value={formData["Bhairab Sports Arena"]}
+                    value={formData["Roghunathpur Sports Arena"]}
                     onChange={(e) =>
-                        setFormData({ ...formData, "Bhairab Sports Arena": Number(e.target.value) })
+                        setFormData({ ...formData, "Roghunathpur Sports Arena": Number(e.target.value) })
                     }
                 />
 

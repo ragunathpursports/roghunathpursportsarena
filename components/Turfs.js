@@ -20,10 +20,10 @@ const Turfs = () => {
                                         className='our-turfs__turf-image'
                                         width={600}
                                     />
-                                    <span className='our-turfs__image-title'>Bhairab Sports Arena</span>
+                                    <span className='our-turfs__image-title'>Roghunathpur Sports Arena</span>
                                 </div>
-                                <h3 className='our-turfs__turf-name'>Bhairab Sports Arena</h3>
-                                <p className='our-turfs__turf-text'>The Home of Football in Bhairab</p>
+                                <h3 className='our-turfs__turf-name'>Roghunathpur Sports Arena</h3>
+                                <p className='our-turfs__turf-text'>The Home of Football in Kashinathpur, Homna</p>
                             </div>
                         </Link>
 

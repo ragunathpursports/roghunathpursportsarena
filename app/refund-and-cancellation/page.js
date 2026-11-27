@@ -7,8 +7,8 @@ const refundAndCancellation = () => {
             <div className="container">
                 <h3 className='primary-heading legal__heading'>Refund and Cancellation policy</h3>
                 <div className='legal__content'>
-                  <h4>Bhairab Sports Arena — Cancellation & Refund Policy</h4>
-                  <p>This policy applies to all football/sports turf slot bookings made via our website (www.bhairabsportsarena.com) or official helpline/WhatsApp. By confirming a slot with an advance payment to our bKash Merchant account (01822402080), customers agree to the terms below.</p>
+                  <h4>Roghunathpur Sports Arena — Cancellation & Refund Policy</h4>
+                  <p>This policy applies to all football/sports turf slot bookings made via our website (www.roghunathpursportsarena.com) or official helpline/WhatsApp. By confirming a slot with an advance payment to our bKash Merchant account (01613633522), customers agree to the terms below.</p>
                   <ol>
                     <li>
                       Cancellation & Refund Timeline <br />
@@ -41,9 +41,9 @@ const refundAndCancellation = () => {
                       Contact for Cancellation <br />
                       To cancel or reschedule, customers must immediately send their Booking Name, Slot Date/Time, and bKash TrxID to:
                       <ul>
-                        <li>Hotline / WhatsApp: <a href="tel: 01822402080">+8801822402080</a></li>
-                        <li>Email: <a href="mailto: bhairabsports.arena@gmail.com">bhairabsports.arena@gmail.com</a></li>
-                        <li>Address: Bhairab</li>
+                        <li>Hotline / WhatsApp: <a href="tel: 01613633522">+8801613633522</a></li>
+                        <li>Email: <a href="mailto: ragunathpursports@gmail.com">ragunathpursports@gmail.com</a></li>
+                        <li>Address: Kashinathpur, Homna</li>
                       </ul>
                     </li>
                   </ol>

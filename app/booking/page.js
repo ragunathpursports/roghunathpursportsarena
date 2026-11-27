@@ -86,7 +86,7 @@ const BookingContent = () => {
   }, [searchParams]);
 
   const [formData, setFormData] = useState({
-    arenaName: "Bhairab Sports Arena",
+    arenaName: "Roghunathpur Sports Arena",
     bookingDate: "",
     timeSlot: "",
     notes: "",
