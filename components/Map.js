@@ -19,7 +19,7 @@ const Map = () => {
                                 className='map__map'
                             ></iframe>
                             <h3 className='our-turfs__turf-name'>Roghunathpur Sports Arena</h3>
-                            <p className='our-turfs__turf-text'>The Home of Football in Kashinathpur, Homna</p>
+                            <p className='our-turfs__turf-text'>The Home of Football in Kashinathpur, Homna </p>
                         </div>
 
                     </div>
