@@ -362,7 +362,7 @@ export default function BookingByDate() {
           border: 2px solid #333;
         }
         .excel-header {
-          background-color: #41890C;
+          background-color: #001219;
           padding: 12px;
           text-align: center;
           border-bottom: 2px solid #333;
@@ -458,10 +458,10 @@ export default function BookingByDate() {
         .summary-title {
           font-size: 20px;
           font-weight: bold;
-          color: #247009;
+          color: #001219;
           margin-bottom: 15px;
           text-transform: uppercase;
-          border-left: 5px solid #247009;
+          border-left: 5px solid #001219;
           padding-left: 10px;
         }
         .summary-table th {
