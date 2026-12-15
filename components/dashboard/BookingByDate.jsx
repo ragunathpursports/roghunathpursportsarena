@@ -17,28 +17,32 @@ export default function BookingByDate() {
 
   // System's actual time slots from ManageSlotPrice.jsx
   const daySlots = [
-    "06:00am to 07:30am",
-    "07:30am to 08:30am",
-    "08:30am to 09:30am",
-    "09:30am to 11:00am",
+    "12:00am to 01:00am",
+    "01:00am to 02:00am",
+    "02:00am to 03:00am",
+    "03:00am to 04:00am",
+    "04:00am to 05:00am",
+    "05:00am to 06:00am",
+    "06:00am to 07:00am",
+    "07:00am to 08:00am",
+    "08:00am to 09:00am",
+    "09:00am to 10:00am",
+    "10:00am to 11:00am",
     "11:00am to 12:00pm",
     "12:00pm to 01:00pm",
-    "01:00pm to 02:30pm",
-    "02:30pm to 03:30pm",
-    "03:30pm to 05:00pm",
+    "01:00pm to 02:00pm",
+    "02:00pm to 03:00pm",
+    "03:00pm to 04:00pm",
+    "04:00pm to 05:00pm",
     "05:00pm to 06:00pm"
   ];
   const nightSlots = [
     "06:00pm to 07:00pm",
-    "07:00pm to 08:30pm",
-    "08:30pm to 09:30pm",
-    "09:30pm to 10:30pm",
-    "10:30pm to 12:00am",
-    "12:00am to 01:00am",
-    "01:00am to 02:00am",
-    "02:00am to 03:30am",
-    "03:30am to 04:30am",
-    "04:30am to 06:00am"
+    "07:00pm to 08:00pm",
+    "08:00pm to 09:00pm",
+    "09:00pm to 10:00pm",
+    "10:00pm to 11:00pm",
+    "11:00pm to 12:00am"
   ];
 
   const matchesArena = (arena1, arena2) => {
